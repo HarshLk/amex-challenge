@@ -1,0 +1,25 @@
+# Local environment
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Competition-provided files and generated artifacts
+data.csv
+feature_description.csv
+r1_details.md
+r1_submission_template.xlsx
+*.xlsx
+outputs/
+scripts/
+
+# Large local scratch files
+*.log
+tmp/
